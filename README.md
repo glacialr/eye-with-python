@@ -1,4 +1,4 @@
- # ASCII Human Eye (Pygame)
+# ASCII Human Eye (Pygame)
 
 > **Made by GLACIALR**
 
